@@ -1,0 +1,16 @@
+fecha,producto,categoria,cantidad,precio,subtotal,iva,total
+2026-06-01,Aceite,Lubricantes,3,180,540,86.4,626.4
+2026-06-01,Filtro,Filtros,2,120,240,38.4,278.4
+2026-06-01,Bujia,Encendido,6,80,480,76.8,556.8
+2026-06-02,Aceite,Lubricantes,4,180,720,115.2,835.2
+2026-06-02,Llanta,Llantas,2,950,1900,304.0,2204.0
+2026-06-02,Filtro,Filtros,3,120,360,57.6,417.6
+2026-06-03,Bujia,Encendido,8,80,640,102.4,742.4
+2026-06-03,Aceite,Lubricantes,5,180,900,144.0,1044.0
+2026-06-03,Llanta,Llantas,1,950,950,152.0,1102.0
+2026-06-04,Filtro,Filtros,4,120,480,76.8,556.8
+2026-06-04,Aceite,Lubricantes,6,180,1080,172.8,1252.8
+2026-06-04,Bujia,Encendido,10,80,800,128.0,928.0
+2026-06-05,Llanta,Llantas,3,950,2850,456.0,3306.0
+2026-06-05,Filtro,Filtros,6,120,720,115.2,835.2
+2026-06-05,Aceite,Lubricantes,7,180,1260,201.6,1461.6
